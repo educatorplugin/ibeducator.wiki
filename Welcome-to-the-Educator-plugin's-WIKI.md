@@ -1,0 +1,1 @@
+Welcome to the Educator plugin's WIKI
